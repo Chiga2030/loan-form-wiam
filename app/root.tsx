@@ -10,6 +10,8 @@ import {
 import type { Route } from "./+types/root";
 import "./app.css";
 import 'bootstrap/dist/css/bootstrap.min.css';
+import { MainContainer } from "./MainContainer";
+
 
 export function meta ({ }: Route.MetaArgs) {
   return [
@@ -41,7 +43,9 @@ export function Layout ({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body>
-        { children }
+        <MainContainer>
+          { children }
+        </MainContainer>
         <ScrollRestoration />
         <Scripts />
       </body>

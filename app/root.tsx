@@ -9,6 +9,7 @@ import {
 
 import type { Route } from "./+types/root";
 import "./app.css";
+import 'bootstrap/dist/css/bootstrap.min.css';
 
 export function meta ({ }: Route.MetaArgs) {
   return [

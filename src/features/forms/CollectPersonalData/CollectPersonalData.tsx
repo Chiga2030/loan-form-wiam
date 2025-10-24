@@ -1,5 +1,6 @@
 import { useState, type DetailedHTMLProps, type FormEventHandler, type HtmlHTMLAttributes, type JSX, type ReactNode, } from 'react'
 import { Form, } from 'react-bootstrap'
+import { useNavigate, } from 'react-router'
 import { useUpdatePersonalData, type PersonalDataFormData, } from 'src/entities/forms/PersonalDataForm/model/personalDataSlice'
 
 
@@ -21,6 +22,7 @@ export const CollectPersonalData = ({
 }: Props): JSX.Element => {
   const [ validated, setValidated, ] = useState(false)
   const { updatePersonalData, } = useUpdatePersonalData()
+  const navigate = useNavigate()
 
   const handleSubmit: FormEventHandler<HTMLFormElement> = event => {
     event.preventDefault()
@@ -48,6 +50,10 @@ export const CollectPersonalData = ({
     }
 
     const isFormValid = form.checkValidity()
+
+    if (isFormValid) {
+      navigate('/address-and-work')
+    }
   }
 
 

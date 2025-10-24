@@ -41,6 +41,7 @@ export default defineConfig([ {
   rules: {
     '@typescript-eslint/no-unsafe-call': 'off',
     '@typescript-eslint/no-unsafe-member-access': 'off',
+    '@typescript-eslint/no-floating-promises': 'off',
     'react/react-in-jsx-scope': 'off',
     'import/no-named-as-default': 0,
     'react-hooks/rules-of-hooks': 'error',

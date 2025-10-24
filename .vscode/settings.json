@@ -1,5 +1,11 @@
 {
   "eslint.format.enable": true,
   "editor.defaultFormatter": "dbaeumer.vscode-eslint",
-  "typescript.format.semicolons": "remove"
+  "typescript.format.semicolons": "remove",
+  "eslint.validate": [
+    "typescript",
+    "typescriptreact",
+    "javascript",
+    "javascriptreact"
+  ]
 }

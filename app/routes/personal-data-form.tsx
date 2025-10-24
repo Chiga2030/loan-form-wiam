@@ -1,6 +1,6 @@
-import { PersonalDataPage } from "../../src/pages/form/PersonalDataPage/PersonalDataPage";
+import { PersonalDataPage, } from '../../src/pages/form/PersonalDataPage/PersonalDataPage'
 
 
 export default function RouteElement () {
-  return <PersonalDataPage />;
+  return <PersonalDataPage />
 }

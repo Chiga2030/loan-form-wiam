@@ -60,7 +60,11 @@ export function Layout ({ children, }: { children: ReactNode }) {
 }
 
 export default function App () {
-  return <Outlet />;
+  return (
+    <Provider store={ store }>
+      <Outlet />
+    </Provider>
+  )
 }
 
 export function ErrorBoundary ({ error, }: Route.ErrorBoundaryProps) {

@@ -1,10 +1,12 @@
 import { configureStore, } from '@reduxjs/toolkit'
 import { useDispatch, useSelector, } from 'react-redux'
 import { personalDataSlice, } from 'src/entities/forms/PersonalDataForm/model/personalDataSlice'
+import { catalogsSlice, } from '../hooks/useCatalog/model/catalogsSlice'
 
 export const store = configureStore({
   reducer: {
     personalData: personalDataSlice.reducer,
+    catalogs: catalogsSlice.reducer,
   },
 })
 

@@ -44,6 +44,7 @@ export default defineConfig([ {
     '@typescript-eslint/no-floating-promises': 'off',
     '@typescript-eslint/no-unsafe-assignment': 'off',
     '@typescript-eslint/no-redundant-type-constituents': 'off',
+    'react-hooks/set-state-in-effect': 'off',
     'react/react-in-jsx-scope': 'off',
     'import/no-named-as-default': 0,
     'react-hooks/rules-of-hooks': 'error',

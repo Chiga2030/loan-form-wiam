@@ -1,5 +1,5 @@
 import type { JSX, } from 'react'
-import { Button, Form, Stack, } from 'react-bootstrap'
+import { Form, } from 'react-bootstrap'
 import { useAppSelector, } from 'src/shared/store/store'
 import { PhoneInput, } from 'src/shared/ui/inputs/PhoneInput/PhoneInput'
 
@@ -46,10 +46,6 @@ export const PersonalDataForm = (): JSX.Element => {
           Укажите пол
         </Form.Control.Feedback>
       </Form.Group>
-
-      <Stack direction="horizontal" >
-        <Button className={ 'ms-auto' } type="submit">Далее</Button>
-      </Stack>
     </>
   )
 }

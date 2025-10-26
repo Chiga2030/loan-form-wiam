@@ -1,5 +1,5 @@
 import { useState, type DetailedHTMLProps, type FormEventHandler, type HtmlHTMLAttributes, type JSX, type ReactNode, } from 'react'
-import { Form, } from 'react-bootstrap'
+import { Button, Form, Stack, } from 'react-bootstrap'
 import { useNavigate, } from 'react-router'
 import { useUpdatePersonalData, type PersonalDataFormData, } from 'src/entities/forms/PersonalDataForm/model/personalDataSlice'
 
@@ -60,6 +60,10 @@ export const CollectPersonalData = ({
   return (
     <Form { ...props } noValidate validated={ validated } onSubmit={ handleSubmit } method={ 'POST' }>
       { children }
+
+      <Stack direction="horizontal" >
+        <Button className={ 'ms-auto' } type="submit">Далее</Button>
+      </Stack>
     </Form>
   )
 }

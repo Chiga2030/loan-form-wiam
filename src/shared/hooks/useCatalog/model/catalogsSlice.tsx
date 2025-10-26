@@ -3,7 +3,7 @@ import type { PayloadAction, } from '@reduxjs/toolkit'
 import { useAppDispatch, } from 'src/shared/store/store'
 
 
-type State = Record<string, string[]>
+type State = Record<string, string[] | undefined>
 
 type CatalogElement = { key: string, value: string[] }
 

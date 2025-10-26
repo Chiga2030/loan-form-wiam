@@ -34,7 +34,7 @@ export const useCatalog = (catalogName: keyof typeof config) => {
 
 
   return {
-    data: catalog,
+    data: catalog || [],
     isLoading,
     error,
   }

@@ -30,19 +30,11 @@ export const personalDataSlice = createSlice({
         ...action.payload,
       }
     },
-
-
-    cleanPersonalData: state => {
-      return {
-        ...state,
-        ...initialState,
-      }
-    },
   },
 })
 
 // Action creators are generated for each case reducer function
-const { updatePersonalData, cleanPersonalData, } = personalDataSlice.actions
+const { updatePersonalData, } = personalDataSlice.actions
 
 
 export const useUpdatePersonalData = () => {
